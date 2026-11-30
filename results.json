@@ -1,5 +1,41 @@
 [
   {
+    "company": "AVAI BIO, INC.",
+    "cik": "1740797",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 70,
+    "resume": "Le directeur financier a démissionné et un CFO intérimaire a été nommé.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000030/form8_avai.htm",
+    "date": "2026-11-30 07:40"
+  },
+  {
+    "company": "GeoVax Labs, Inc.",
+    "cik": "832489",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 20,
+    "resume": "GeoVax Labs lutte pour se conformer aux exigences de Nasdaq après un avis de non‑conformité.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
+    "date": "2026-11-30 07:40"
+  },
+  {
+    "company": "Coronado Global Resources Inc.",
+    "cik": "1770561",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Annonce de réponse à des spéculations médiatiques sans autre information financière.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1770561/000110465926132615/tm2630822d1_8k.htm",
+    "date": "2026-11-30 07:40"
+  },
+  {
     "company": "HeartSciences Inc.",
     "cik": "1468492",
     "form": "8-K",
@@ -2456,47 +2492,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000308/mmm-20261020.htm",
     "date": "2026-10-20 06:35"
-  },
-  {
-    "company": "Quoin Pharmaceuticals Ltd.",
-    "cik": "1671502",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Quoin Pharmaceuticals annonce des résultats cliniques prometteurs pour son traitement QRX003 contre le syndrome de Netherton.",
-    "activite": "Développe des thérapies topiques pour le syndrome de Netherton.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926117080/tm2627720d1_8k.htm",
-    "date": "2026-10-20 06:35"
-  },
-  {
-    "company": "HASBRO, INC.",
-    "cik": "46080",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 90,
-    "resume": "Hasbro annonce une forte croissance du chiffre d'affaires et relève ses perspectives 2026",
-    "activite": "Entreprise de jeux, propriété intellectuelle et jouets",
-    "chiffres": {
-      "revenu": "$600 million",
-      "benefice": "$517 million",
-      "bpa": "$2.77 per diluted share",
-      "croissance": "15%",
-      "dividende": "$0.70 per common share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/46080/000004608026000058/exhibit991q32026.htm",
-    "date": "2026-10-20 06:32"
-  },
-  {
-    "company": "Chord Energy Corp",
-    "cik": "1486159",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce de la démission du PDG et de la nomination d'un nouveau dirigeant.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1486159/000148615926000037/chrd-20261016.htm",
-    "date": "2026-10-19 17:27"
   }
 ]
