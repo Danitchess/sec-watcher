@@ -1,5 +1,29 @@
 [
   {
+    "company": "Katapult Holdings, Inc.",
+    "cik": "1785424",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de prêt revolving de 110 M$ pour Katapult",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1785424/000178542426000012/exhibit101secondamendedand.htm",
+    "date": "2026-11-30 17:27"
+  },
+  {
+    "company": "Envista Holdings Corp",
+    "cik": "1757073",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 70,
+    "resume": "Envista Holdings a conclu un accord de crédit de 350 M€ et 750 M$ ainsi que l'émission de 430 M$ de notes senior.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/ea0313921-8k_envista.htm",
+    "date": "2026-11-30 17:26"
+  },
+  {
     "company": "AVAI BIO, INC.",
     "cik": "1740797",
     "form": "8-K",
@@ -2463,34 +2487,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/319654/000119312526426034/2026-10_permian_basin_8-.htm",
     "date": "2026-10-20 11:06"
-  },
-  {
-    "company": "MUELLER INDUSTRIES INC",
-    "cik": "89439",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 90,
-    "resume": "Mueller Industries affiche une hausse du chiffre d'affaires et du bénéfice au troisième trimestre 2026, avec une augmentation du dividende.",
-    "activite": "Fabrication de produits industriels pour les marchés de l’air, de l’eau, du pétrole et du gaz, du confort climatique, de la préservation des aliments, de la transmission électrique, médical, aérospatial et automobile.",
-    "chiffres": {
-      "revenu": "$1.42 billion",
-      "benefice": "$221.2 million",
-      "bpa": "$1.00",
-      "dividende": "$0.175"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm",
-    "date": "2026-10-20 11:03"
-  },
-  {
-    "company": "3M CO",
-    "cik": "66740",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "3M a publié ses résultats du troisième trimestre 2026 et mis à jour ses prévisions annuelles.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000308/mmm-20261020.htm",
-    "date": "2026-10-20 06:35"
   }
 ]
