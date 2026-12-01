@@ -1,5 +1,41 @@
 [
   {
+    "company": "F&amp;G Annuities &amp; Life, Inc.",
+    "cik": "1934850",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "F&G a attribué des primes de rétention à plusieurs dirigeants.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1934850/000193485026000139/fg-20261124.htm",
+    "date": "2026-12-01 16:42"
+  },
+  {
+    "company": "RUSH ENTERPRISES INC \\TX\\",
+    "cik": "1012019",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Rush Enterprises lance un programme de rachat d'actions de 150 M$.",
+    "activite": "Fournisseur de solutions pour l'industrie des véhicules commerciaux, exploitant le plus grand réseau de concessions de camions et bus en Amérique du Nord.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1012019/000143774926038580/ex_1052662.htm",
+    "date": "2026-12-01 16:42"
+  },
+  {
+    "company": "Shoals Technologies Group, Inc.",
+    "cik": "1831651",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 25,
+    "resume": "Avis de règlement d'actions dérivées contre Shoals Technologies Group.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1831651/000183165126000127/exhibit991summarynoticeofp.htm",
+    "date": "2026-12-01 16:42"
+  },
+  {
     "company": "Katapult Holdings, Inc.",
     "cik": "1785424",
     "form": "8-K",
@@ -2451,41 +2487,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1325814/000162828026066476/exhibit991-newsreleaseissu.htm",
     "date": "2026-10-20 15:39"
-  },
-  {
-    "company": "Federal Home Loan Bank of Boston",
-    "cik": "1331463",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées avec plusieurs montants, dont un de 500 000 000 $.",
-    "activite": "Le Federal Home Loan Bank of Boston obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000198/fhlbbost-20261014.htm",
-    "date": "2026-10-20 15:38"
-  },
-  {
-    "company": "CAPITAL CITY BANK GROUP INC",
-    "cik": "726601",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Capital City Bank Group a publié un communiqué de presse sur ses résultats financiers du trimestre et du semestre se terminant le 30 septembre 2026.",
-    "activite": "Groupe bancaire possédant la filiale Capital City Bank.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/726601/000072660126000027/ccbg-20261020.htm",
-    "date": "2026-10-20 11:14"
-  },
-  {
-    "company": "PERMIAN BASIN ROYALTY TRUST",
-    "cik": "319654",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le trust a publié un communiqué sur la distribution mensuelle de liquidités aux porteurs d'unités.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/319654/000119312526426034/2026-10_permian_basin_8-.htm",
-    "date": "2026-10-20 11:06"
   }
 ]
