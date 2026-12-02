@@ -1,5 +1,46 @@
 [
   {
+    "company": "INSIGHT ENTERPRISES INC",
+    "cik": "932696",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 90,
+    "resume": "Insight Enterprises affiche une croissance solide de son chiffre d'affaires et de son bénéfice en tant que leader des solutions intégrées d'IA.",
+    "activite": "Fournisseur intégré de solutions IT combinant matériel, logiciels, cloud et services d'IA.",
+    "chiffres": {
+      "revenu": "$9.0B (+9%)",
+      "benefice": "$2.0B (+15%)"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000093/exhibit991.htm",
+    "date": "2026-12-02 11:55"
+  },
+  {
+    "company": "DEERE &amp; CO",
+    "cik": "315189",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Le conseil d'administration a annoncé une hausse du dividende trimestriel.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-20261202x8k.htm",
+    "date": "2026-12-02 11:39"
+  },
+  {
+    "company": "FULLER H B CO",
+    "cik": "39368",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Nomination de Mark Henneman au conseil d'administration et départ de Tom Handley",
+    "activite": "Fabricant mondial de colles, revêtements fonctionnels et mastics",
+    "chiffres": {
+      "revenu": "$3.5 billion"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926038626/ex_1053280.htm",
+    "date": "2026-12-02 11:35"
+  },
+  {
     "company": "F&amp;G Annuities &amp; Life, Inc.",
     "cik": "1934850",
     "form": "8-K",
@@ -2449,43 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226047801/ex10-1.htm",
     "date": "2026-10-20 17:31"
-  },
-  {
-    "company": "Dream Finders Homes, Inc.",
-    "cik": "1825088",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 75,
-    "resume": "Dream Finders Homes a finalisé l'acquisition de Beazer Homes et levé plus d'un milliard de dollars de financement.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1825088/000162828026066548/dream-20261020.htm",
-    "date": "2026-10-20 17:29"
-  },
-  {
-    "company": "Monroe Capital Income Plus Corp",
-    "cik": "1742313",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Émission de 839 725 actions à 9,70 $ et distribution d’un dividende de 0,068 $ par action.",
-    "activite": "",
-    "chiffres": {
-      "dividende": "$0.068"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1742313/000174231326000062/mcip-20261020.htm",
-    "date": "2026-10-20 15:43"
-  },
-  {
-    "company": "Federal Home Loan Bank of Des Moines",
-    "cik": "1325814",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Nomination d'un nouveau directeur commercial",
-    "activite": "Banque coopérative régionale soutenant le logement abordable, le développement économique et l'amélioration des communautés dans 13 États et 3 territoires",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1325814/000162828026066476/exhibit991-newsreleaseissu.htm",
-    "date": "2026-10-20 15:39"
   }
 ]
