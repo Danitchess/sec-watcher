@@ -1,5 +1,29 @@
 [
   {
+    "company": "Federal Home Loan Bank of Boston",
+    "cik": "1331463",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Boston.",
+    "activite": "Banque fédérale de prêts hypothécaires qui obtient des fonds en vendant des obligations consolidées sur les marchés de capitaux.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000230/fhlbbost-20261130.htm",
+    "date": "2026-12-03 13:52"
+  },
+  {
+    "company": "Federal Home Loan Bank of San Francisco",
+    "cik": "1316944",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit l'émission d'obligations consolidées par la banque.",
+    "activite": "Banque fédérale de prêts hypothécaires qui finance ses activités par la vente d'obligations consolidées.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1316944/000131694426000197/fhlbsf-20261201.htm",
+    "date": "2026-12-03 12:20"
+  },
+  {
     "company": "INSIGHT ENTERPRISES INC",
     "cik": "932696",
     "form": "8-K",
@@ -2466,29 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/717954/000162828026066610/unf-20261021.htm",
     "date": "2026-10-21 08:06"
-  },
-  {
-    "company": "UDR, Inc.",
-    "cik": "74208",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "UDR annonce la création d’une coentreprise avec Apollo pour un portefeuille d’appartements d’une valeur d’environ 2 milliards de dollars.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000081/udr-20261021x8k.htm",
-    "date": "2026-10-21 08:05"
-  },
-  {
-    "company": "Aspire-Lakewood Holdings, Inc.",
-    "cik": "1847345",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 60,
-    "resume": "Accord de services de gestion avec paiement de frais de clôture de 500 000 $ et frais annuels basés sur l'EBITDA.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226047801/ex10-1.htm",
-    "date": "2026-10-20 17:31"
   }
 ]
