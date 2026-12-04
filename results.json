@@ -1,5 +1,41 @@
 [
   {
+    "company": "Sculptor Diversified Real Estate Income Trust, Inc.",
+    "cik": "1914496",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport annonce l’émission d’actions et la distribution de dividendes aux actionnaires.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1914496/000191449626000172/sreit-20261130.htm",
+    "date": "2026-12-04 13:21"
+  },
+  {
+    "company": "NEXTERA ENERGY INC",
+    "cik": "753308",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Opinion juridique sur l'émission d'obligations par Florida Power & Light",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/exhibit5atonee-fpl8xkdated.htm",
+    "date": "2026-12-04 13:14"
+  },
+  {
+    "company": "FLORIDA POWER &amp; LIGHT CO",
+    "cik": "37634",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Opinion juridique sur l'émission de plusieurs obligations de Florida Power & Light.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/37634/000075330826000092/exhibit5atonee-fpl8xkdated.htm",
+    "date": "2026-12-04 13:14"
+  },
+  {
     "company": "CINTAS CORP",
     "cik": "723254",
     "form": "8-K",
@@ -2454,41 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026111378/ea0309217-8k_t1energy.htm",
     "date": "2026-10-21 16:46"
-  },
-  {
-    "company": "CACI INTERNATIONAL INC /DE/",
-    "cik": "16058",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "CACI International a publié ses résultats financiers du premier trimestre fiscal 2027.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/16058/000162828026066740/caci-20261021.htm",
-    "date": "2026-10-21 16:45"
-  },
-  {
-    "company": "GETTY REALTY CORP /MD/",
-    "cik": "1052752",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Getty Realty Corp. a publié son communiqué de résultats du trimestre se terminant le 30 septembre 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1052752/000119312526427933/gty-20261021.htm",
-    "date": "2026-10-21 16:45"
-  },
-  {
-    "company": "GROUP 1 AUTOMOTIVE INC",
-    "cik": "1031203",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le dépôt présente le tableau des matières d'un accord d'achat‑vente.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000139/exhibit21-101926.htm",
-    "date": "2026-10-21 12:41"
   }
 ]
