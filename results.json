@@ -1,5 +1,41 @@
 [
   {
+    "company": "CINTAS CORP",
+    "cik": "723254",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 20,
+    "resume": "Cintas fait face à des actions judiciaires visant à bloquer sa fusion avec UniFirst",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_8k.htm",
+    "date": "2026-12-03 17:28"
+  },
+  {
+    "company": "Youmi Inc.",
+    "cik": "2137360",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de règlement de 30 000 $ avec le consultant",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/d12012026ex102.htm",
+    "date": "2026-12-03 17:27"
+  },
+  {
+    "company": "Apimeds Pharmaceuticals US, Inc.",
+    "cik": "1894525",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Apimeds a signé un accord de 24 mois avec VOAT AI pour développer et exploiter une blockchain publicitaire.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026126524/ea0314468-8k_apimeds.htm",
+    "date": "2026-12-03 17:25"
+  },
+  {
     "company": "Federal Home Loan Bank of Boston",
     "cik": "1331463",
     "form": "8-K",
@@ -2454,41 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1031203/000103120326000139/exhibit21-101926.htm",
     "date": "2026-10-21 12:41"
-  },
-  {
-    "company": "FORTRESS CREDIT REALTY INCOME TRUST",
-    "cik": "2026738",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le trust a publié sa valeur nette d'inventaire par action au 30 septembre 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2026738/000119312526427588/ck0002026738-20261016.htm",
-    "date": "2026-10-21 12:26"
-  },
-  {
-    "company": "Voyager Therapeutics, Inc.",
-    "cik": "1640266",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 75,
-    "resume": "Voyager Therapeutics nomme Robin Swartz président et future CEO, avec un salaire annuel de 625 000 $.",
-    "activite": "Développe des thérapies géniques, dont le candidat VY1706 pour la maladie d'Alzheimer.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1640266/000119312526427224/d157795d8k.htm",
-    "date": "2026-10-21 08:07"
-  },
-  {
-    "company": "UNIFIRST CORP",
-    "cik": "717954",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "UniFirst publie ses résultats financiers du quatrième trimestre et de l'exercice 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/717954/000162828026066610/unf-20261021.htm",
-    "date": "2026-10-21 08:06"
   }
 ]
