@@ -1,5 +1,41 @@
 [
   {
+    "company": "OLENOX INDUSTRIES INC.",
+    "cik": "1023994",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le 30 novembre 2026, Olinox a émis plusieurs séries d'actions dans le cadre d'acquisitions et de règlements.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026126972/ea0314614-8k_olenox.htm",
+    "date": "2026-12-04 17:28"
+  },
+  {
+    "company": "Cottonwood Communities, Inc.",
+    "cik": "1692951",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Cottonwood Communities a levé 1,630,000 $ et 4,617,490 $ via des placements privés d'actions privilégiées en décembre 2026.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000236/cci-20261130.htm",
+    "date": "2026-12-04 17:28"
+  },
+  {
+    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "cik": "1979414",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "La société a obtenu l'approbation du ministère israélien de la Santé pour démarrer des études cliniques.",
+    "activite": "Lancement d'études cliniques pour ses programmes investigatifs",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013169/neonctechnologies_8k.htm",
+    "date": "2026-12-04 17:28"
+  },
+  {
     "company": "Sculptor Diversified Real Estate Income Trust, Inc.",
     "cik": "1914496",
     "form": "8-K",
@@ -2454,41 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/lbrt-20261021.htm",
     "date": "2026-10-21 17:30"
-  },
-  {
-    "company": "MSD Investment Corp.",
-    "cik": "1849894",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "MSD Investment Corp. a annoncé la vente de 6,334,459 actions pour environ 150 M$",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1849894/000119312526427990/ck0001849894-20261019.htm",
-    "date": "2026-10-21 17:29"
-  },
-  {
-    "company": "Opendoor Technologies Inc.",
-    "cik": "1801169",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce du départ du président et nomination du CEO comme nouveau président",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1801169/000114036126040415/ef20084206_8k.htm",
-    "date": "2026-10-21 17:28"
-  },
-  {
-    "company": "T1 Energy Inc.",
-    "cik": "1992243",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "T1 Energy a acquis des actifs de propriété intellectuelle pour 133,0 M$.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026111378/ea0309217-8k_t1energy.htm",
-    "date": "2026-10-21 16:46"
   }
 ]
