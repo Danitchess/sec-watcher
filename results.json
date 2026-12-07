@@ -1,5 +1,43 @@
 [
   {
+    "company": "Fidelity Private Credit Fund",
+    "cik": "1920453",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "Le fonds a augmenté son crédit revolving à 1,225 M$ et prolongé les échéances.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489058/ck0001920453-20261203.htm",
+    "date": "2026-12-07 10:38"
+  },
+  {
+    "company": "CHS INC",
+    "cik": "823277",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "Élection de nouveaux administrateurs et réélection de membres du conseil de CHS, avec mention du chiffre d'affaires de 39 milliards $",
+    "activite": "CHS est une coopérative agricole mondiale fournissant des intrants, l'accès aux marchés et des services de gestion des risques.",
+    "chiffres": {
+      "revenu": "$39 billion"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000044/a2027chsboardelectionrel.htm",
+    "date": "2026-12-07 09:54"
+  },
+  {
+    "company": "Superplanet, Inc.",
+    "cik": "1621672",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Superplanet a acheté 5 Bitcoin à 46 745,12 $ chacun et détient 2 160 Bitcoin à un prix moyen de 63 086,02 $.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038993/slgg20261207_8k.htm",
+    "date": "2026-12-07 09:36"
+  },
+  {
     "company": "OLENOX INDUSTRIES INC.",
     "cik": "1023994",
     "form": "8-K",
@@ -2449,46 +2487,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000575/mays4705731-8k.htm",
     "date": "2026-10-22 09:37"
-  },
-  {
-    "company": "FIRST BANCORP /PR/",
-    "cik": "1057706",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "First BanCorp annonce un bénéfice net de 96,1 M$ au T3 2026, avec hausse du dividende et un programme de rachat d’actions.",
-    "activite": "Holding bancaire de FirstBank Puerto Rico, offrant des services bancaires et financiers.",
-    "chiffres": {
-      "benefice": "$96.1 million",
-      "bpa": "$0.63",
-      "croissance": "3.3%",
-      "dividende": "25% increase"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1057706/000105770626000028/exhibit991.htm",
-    "date": "2026-10-22 09:30"
-  },
-  {
-    "company": "POOL CORP",
-    "cik": "945841",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Pool Corporation a publié ses résultats du troisième trimestre et confirmé ses prévisions de bénéfices pour 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/945841/000119312526428428/pool-20261022.htm",
-    "date": "2026-10-22 09:26"
-  },
-  {
-    "company": "Liberty Energy Inc.",
-    "cik": "1694028",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Déclaration de résultats du troisième trimestre 2026",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000055/lbrt-20261021.htm",
-    "date": "2026-10-21 17:30"
   }
 ]
