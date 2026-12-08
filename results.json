@@ -1,5 +1,29 @@
 [
   {
+    "company": "AgEagle Aerial Systems Inc.",
+    "cik": "8504",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 60,
+    "resume": "Nomination d'un directeur des opérations intérimaire avec salaire de 275 000 $ et bonus potentiel de 125 000 $.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/ex10-1.htm",
+    "date": "2026-12-07 17:30"
+  },
+  {
+    "company": "LOWES COMPANIES INC",
+    "cik": "60667",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 70,
+    "resume": "Le conseil a approuvé une attribution d'options d'achat d'actions d'une valeur d'environ 40 M$ au PDG.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/low-20261202.htm",
+    "date": "2026-12-07 17:30"
+  },
+  {
     "company": "Fidelity Private Credit Fund",
     "cik": "1920453",
     "form": "8-K",
@@ -2463,29 +2487,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026111632/ea0309418-8k_xtiaero.htm",
     "date": "2026-10-22 14:05"
-  },
-  {
-    "company": "American Fusion, Inc.",
-    "cik": "96664",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "American Fusion, Inc. annonce le changement de son cabinet d’audit, passant de JV CPA à MBP Global LLP.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn_8k.htm",
-    "date": "2026-10-22 13:46"
-  },
-  {
-    "company": "MAYS J W INC",
-    "cik": "54187",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le dépôt informe de la publication des résultats financiers du trimestre et de l'exercice clos le 31 juillet 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/54187/000120677426000575/mays4705731-8k.htm",
-    "date": "2026-10-22 09:37"
   }
 ]
