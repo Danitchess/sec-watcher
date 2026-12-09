@@ -1,5 +1,43 @@
 [
   {
+    "company": "Ondas Inc.",
+    "cik": "1646188",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "Ondas a finalisé l'acquisition d'Aran Defense pour renforcer ses capacités de fabrication de systèmes de défense autonomes.",
+    "activite": "Ondas développe et fabrique des systèmes de défense autonomes.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm",
+    "date": "2026-12-09 09:25"
+  },
+  {
+    "company": "MODEXUS SOLUTIONS, INC.",
+    "cik": "67347",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Modexus Solutions signe un accord de fusion avec Samsung Electronics, prévoyant un paiement de 267,35 $ par action.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm",
+    "date": "2026-12-09 09:17"
+  },
+  {
+    "company": "AMC Robotics Corp",
+    "cik": "1937891",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "AMC Robotics annonce le lancement prévu de sa production au Vietnam avec un potentiel de 100 M$ de revenus.",
+    "activite": "AMC Robotics conçoit des robots d'IA pour la sécurité, la surveillance et l'inspection.",
+    "chiffres": {
+      "revenu": "$100 million"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226055956/ex99-1.htm",
+    "date": "2026-12-09 09:15"
+  },
+  {
     "company": "JONES FINANCIAL COMPANIES LLLP",
     "cik": "815917",
     "form": "8-K",
@@ -2451,41 +2489,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1634452/000119312526429794/d151645d8k.htm",
     "date": "2026-10-23 11:15"
-  },
-  {
-    "company": "Federal Home Loan Bank of Des Moines",
-    "cik": "1325814",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport annonce les résultats du troisième trimestre 2026 et le dividende approuvé.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1325814/000162828026066996/fhlbdm-20261023.htm",
-    "date": "2026-10-23 11:03"
-  },
-  {
-    "company": "NorthEast Community Bancorp, Inc./MD/",
-    "cik": "1847398",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le dépôt annonce la publication des résultats financiers du troisième et du neuvième mois se terminant le 30 septembre 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1847398/000110465926118368/tm2628181d1_8k.htm",
-    "date": "2026-10-23 10:59"
-  },
-  {
-    "company": "AUTOLIV INC",
-    "cik": "1034670",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Autoliv publie ses résultats financiers du troisième trimestre 2026",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1034670/000119312526429404/alv-20261023.htm",
-    "date": "2026-10-23 06:12"
   }
 ]
