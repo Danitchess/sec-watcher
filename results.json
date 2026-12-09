@@ -1,5 +1,41 @@
 [
   {
+    "company": "JONES FINANCIAL COMPANIES LLLP",
+    "cik": "815917",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le partenaire général Keir Gumbs annonce son départ de la société.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/815917/000119312526491138/ck0000815917-20261208.htm",
+    "date": "2026-12-08 17:30"
+  },
+  {
+    "company": "Celularity Inc",
+    "cik": "1752828",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Nomination d'une nouvelle directrice financière et départ du précédent CFO.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/form8-k.htm",
+    "date": "2026-12-08 17:29"
+  },
+  {
+    "company": "VEEA INC.",
+    "cik": "1840317",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 55,
+    "resume": "Veea Inc. signe un accord d'échange d'actions pour acquérir NovaGen et restructurer son activité edge.",
+    "activite": "Veea développe des solutions d'IA digitale et d'infrastructure edge, et acquiert NovaGen, spécialisée en technologies de longévité et médecine régénérative.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026127742/ea0314804-8k_veeainc.htm",
+    "date": "2026-12-08 17:28"
+  },
+  {
     "company": "J.P. Morgan Real Estate Income Trust, Inc.",
     "cik": "1893262",
     "form": "8-K",
@@ -2451,41 +2487,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1034670/000119312526429404/alv-20261023.htm",
     "date": "2026-10-23 06:12"
-  },
-  {
-    "company": "Zymeworks Inc.",
-    "cik": "1937653",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Zymeworks signe un accord de licence et de collaboration avec Roche, incluant un paiement initial de 55 M$ et des jalons pouvant atteindre 718 M$.",
-    "activite": "entreprise de biotechnologie développant des biothérapies multispecifiques",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000055/finalpr.htm",
-    "date": "2026-10-23 06:07"
-  },
-  {
-    "company": "Valor Energy Inc",
-    "cik": "1711012",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Valor Energy acquiert un centre informatique à Youngstown pour le transformer en data center IA",
-    "activite": "Valor Energy développe un centre de données dédié à l'intelligence artificielle et au calcul haute performance",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026111763/ea0309444-8k_valor.htm",
-    "date": "2026-10-22 17:29"
-  },
-  {
-    "company": "Glucotrack, Inc.",
-    "cik": "1506983",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Accord d'achat de titres entre Glucotrack et des investisseurs",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1506983/000149315226048139/ex10-1.htm",
-    "date": "2026-10-22 17:29"
   }
 ]
