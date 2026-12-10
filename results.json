@@ -1,5 +1,46 @@
 [
   {
+    "company": "Stitch Fix, Inc.",
+    "cik": "1576942",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 35,
+    "resume": "Stitch Fix a enregistré une perte nette de 4,2 M$ au premier trimestre, avec un revenu en baisse de 3,7 %.",
+    "activite": "Stitch Fix propose un service de stylisme personnel en ligne.",
+    "chiffres": {
+      "revenu": "$329.4 million (-3.7%)",
+      "croissance": "5.2%"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/exhibit991-q127.htm",
+    "date": "2026-12-10 16:07"
+  },
+  {
+    "company": "Marvell Technology, Inc.",
+    "cik": "1835632",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Marvell annonce un dividende trimestriel de 0,06 $ par action",
+    "activite": "Marvell conçoit des solutions de semi-conducteurs pour l’infrastructure de données",
+    "chiffres": {
+      "dividende": "$0.06"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026078397/a20261210dividendpressrele.htm",
+    "date": "2026-12-10 16:06"
+  },
+  {
+    "company": "LAKELAND INDUSTRIES INC",
+    "cik": "798081",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Lakeland Industries publie ses résultats financiers du troisième trimestre 2026.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/798081/000119312526493181/lake-20261210.htm",
+    "date": "2026-12-10 16:06"
+  },
+  {
     "company": "Upland Software, Inc.",
     "cik": "1505155",
     "form": "8-K",
@@ -2449,41 +2490,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926118615/tm2628260d1_8k.htm",
     "date": "2026-10-26 08:00"
-  },
-  {
-    "company": "Greenwave Technology Solutions, Inc.",
-    "cik": "1589149",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce de la date de l'assemblée annuelle 2026 et des modalités de dépôt des propositions d'actionnaires",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1589149/000149315226048288/form8-k.htm",
-    "date": "2026-10-23 17:30"
-  },
-  {
-    "company": "Innventure, Inc.",
-    "cik": "2001557",
-    "form": "8-K",
-    "sentiment": "negatif",
-    "score": 15,
-    "resume": "L'entreprise a reçu un avis de non-conformité au critère de prix minimum du Nasdaq, risquant la radiation.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000198/innv-20261023.htm",
-    "date": "2026-10-23 17:30"
-  },
-  {
-    "company": "Andersons, Inc.",
-    "cik": "821026",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "La société a annoncé la suppression du poste de directrice des ressources humaines.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000134/ande-20261021.htm",
-    "date": "2026-10-23 17:28"
   }
 ]
