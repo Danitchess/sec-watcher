@@ -1,5 +1,29 @@
 [
   {
+    "company": "Bakkt, Inc.",
+    "cik": "1820302",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Bakkt annonce une forte hausse de son volume de transactions en novembre 2026.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026078453/bakkt-20261209.htm",
+    "date": "2026-12-10 17:31"
+  },
+  {
+    "company": "Hall Chadwick Acquisition Corp",
+    "cik": "2079013",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "Les actionnaires ont approuvé la fusion, la domestication et le rachat de parts pour environ 214 M$.",
+    "activite": "Hall Chadwick Acquisition Corp. est une société d’acquisition (SPAC) qui réalise une combinaison d’affaires avec REEcycle Holdings.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013364/hallchadwick_8k.htm",
+    "date": "2026-12-10 17:30"
+  },
+  {
     "company": "Stitch Fix, Inc.",
     "cik": "1576942",
     "form": "8-K",
@@ -2465,30 +2489,6 @@
     "activite": "",
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926033462/slgg20261025_8k.htm",
-    "date": "2026-10-26 08:00"
-  },
-  {
-    "company": "GameSquare Holdings, Inc.",
-    "cik": "1714562",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Accord d'indemnisation des administrateurs et dirigeants",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226048423/ex10-2.htm",
-    "date": "2026-10-26 08:00"
-  },
-  {
-    "company": "Adagio Medical Holdings, Inc.",
-    "cik": "2006986",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Les actionnaires ont approuvé un fractionnement d'actions inversé.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926118615/tm2628260d1_8k.htm",
     "date": "2026-10-26 08:00"
   }
 ]
