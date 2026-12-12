@@ -1,5 +1,29 @@
 [
   {
+    "company": "Brand Engagement Network Inc.",
+    "cik": "1838163",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 30,
+    "resume": "La société a reçu une notification de Nasdaq pour non‑respect du règlement 5635(c) et doit soumettre un plan de conformité.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/form8-k.htm",
+    "date": "2026-12-11 17:30"
+  },
+  {
+    "company": "Brand Engagement Network Inc.",
+    "cik": "1838163",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 20,
+    "resume": "La société signale des manquements aux règles Nasdaq et travaille à se mettre en conformité.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/form8-ka.htm",
+    "date": "2026-12-11 17:29"
+  },
+  {
     "company": "Bakkt, Inc.",
     "cik": "1820302",
     "form": "8-K",
@@ -2464,31 +2488,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/2037804/000158064226007100/newmountain_8k.htm",
     "date": "2026-10-26 14:36"
-  },
-  {
-    "company": "LANDMARK BANCORP INC",
-    "cik": "1141688",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 90,
-    "resume": "Landmark Bancorp déclare un dividende en espèces de 0,21 $ par action et un dividende en actions de 5 %.",
-    "activite": "Banque communautaire offrant des services financiers et bancaires.",
-    "chiffres": {
-      "dividende": "$0.21 per share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1141688/000149315226048481/ex99-1.htm",
-    "date": "2026-10-26 14:11"
-  },
-  {
-    "company": "Super League Enterprise, Inc.",
-    "cik": "1621672",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "La société a acheté quatre bitcoins comme actif de trésorerie.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926033462/slgg20261025_8k.htm",
-    "date": "2026-10-26 08:00"
   }
 ]
