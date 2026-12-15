@@ -1,5 +1,29 @@
 [
   {
+    "company": "FullPAC, Inc.",
+    "cik": "2076148",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "FullPAC a mis fin à son accord avec son agent de placement tout en poursuivant son offre d'actions en auto‑souscription.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2076148/000149315226056703/form8-k.htm",
+    "date": "2026-12-14 19:48"
+  },
+  {
+    "company": "ITG, Inc./DE/",
+    "cik": "2110117",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "ITG a augmenté son crédit revolving de 185,0 M$ à 250,0 M$.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2110117/000162828026078963/itg-20261211.htm",
+    "date": "2026-12-14 17:30"
+  },
+  {
     "company": "CorMedix Inc.",
     "cik": "1410098",
     "form": "8-K",
@@ -2460,29 +2484,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/q3_2026sxcearningsdeckxv.htm",
     "date": "2026-10-27 09:24"
-  },
-  {
-    "company": "PGIM Private Credit Fund",
-    "cik": "1923622",
-    "form": "8-K",
-    "sentiment": "inconnu",
-    "score": 50,
-    "resume": "{\n  \"sentiment\":\"neutre\",\n  \"score\":50,\n  \"resume\":\"Le fonds a déclaré des distributions régulières et indique un actif net de 318,1 M$.\",\n  \"activite\":\"\",\n  \"chiffres\":{\n    \"revenu\":\"\",\n    \"benefic",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1923622/000192362226000018/ck0001923622-20261027.htm",
-    "date": "2026-10-27 09:22"
-  },
-  {
-    "company": "PERPETUA RESOURCES CORP.",
-    "cik": "1526243",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 80,
-    "resume": "Perpetua Resources a annoncé un accord de financement avec l'armée américaine pour explorer le tungstène à Stibnite.",
-    "activite": "Exploration et évaluation de la production de concentré de tungstène dans le district minier historique de Stibnite.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926118875/tm2628317d1_8k.htm",
-    "date": "2026-10-26 17:30"
   }
 ]
