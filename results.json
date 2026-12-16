@@ -1,5 +1,41 @@
 [
   {
+    "company": "Braze, Inc.",
+    "cik": "1676238",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Braze informe du retrait et du nouveau dépôt du formulaire de notification pré-fusion dans le cadre de son acquisition par Salesforce.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1676238/000095010326019315/dp258665_8k.htm",
+    "date": "2026-12-15 17:30"
+  },
+  {
+    "company": "VAIL RESORTS INC",
+    "cik": "812011",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le conseil d'administration signale un différend concernant le dépouillement des votes de l'assemblée annuelle.",
+    "activite": "Vail Resorts exploite un réseau de 42 stations de montagne en Amérique du Nord, Europe et Australie.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000183/a20261215pressrelease.htm",
+    "date": "2026-12-15 17:28"
+  },
+  {
+    "company": "Eightco Holdings Inc.",
+    "cik": "1892492",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Amendement du certificat de formation augmentant le nombre d'actions autorisées",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226056906/ex3-1.htm",
+    "date": "2026-12-15 17:28"
+  },
+  {
     "company": "FullPAC, Inc.",
     "cik": "2076148",
     "form": "8-K",
@@ -2445,44 +2481,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/750558/000119312526433741/qnbc-20261027.htm",
     "date": "2026-10-27 14:22"
-  },
-  {
-    "company": "Cottonwood Communities, Inc.",
-    "cik": "1692951",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 75,
-    "resume": "Cottonwood Communities a levé 2,44 M$ grâce à la vente d'actions privilégiées convertibles.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1692951/000169295126000200/cci-20261021.htm",
-    "date": "2026-10-27 13:56"
-  },
-  {
-    "company": "Federal Home Loan Bank of Pittsburgh",
-    "cik": "1330399",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Pittsburgh.",
-    "activite": "Elle collecte des fonds en vendant des obligations consolidées pour soutenir les prêts hypothécaires.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1330399/000133039926000144/ck0001330399-20261021.htm",
-    "date": "2026-10-27 09:24"
-  },
-  {
-    "company": "SunCoke Energy, Inc.",
-    "cik": "1514705",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "SunCoke affiche une hausse de l'EBITDA ajusté et maintient son dividende trimestriel.",
-    "activite": "SunCoke produit du coke et fournit des services industriels, logistiques et de transport.",
-    "chiffres": {
-      "bpa": "$0.25",
-      "dividende": "$0.12 per share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000047/q3_2026sxcearningsdeckxv.htm",
-    "date": "2026-10-27 09:24"
   }
 ]
