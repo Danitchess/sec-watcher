@@ -1,5 +1,43 @@
 [
   {
+    "company": "Hancock Park Corporate Income, Inc.",
+    "cik": "1661306",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le conseil a approuvé la conversion de la société en trust liquidateur et le paiement anticipé de deux distributions de 0,01 $ par action.",
+    "activite": "Liquidation des actifs restants et distribution du produit net aux actionnaires.",
+    "chiffres": {
+      "dividende": "$0.01 per share"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1661306/000166130626000102/ck0001661306-20261216.htm",
+    "date": "2026-12-16 10:27"
+  },
+  {
+    "company": "Vylor Inc.",
+    "cik": "2128626",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Annonce de la tenue de l'assemblée annuelle des actionnaires",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/d194296d8k.htm",
+    "date": "2026-12-16 09:52"
+  },
+  {
+    "company": "Pacaso Inc.",
+    "cik": "1858206",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de transition du CEO vers le poste de président exécutif avec un salaire annuel de 12 000 $.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1858206/000149315226056972/ex10-1.htm",
+    "date": "2026-12-16 09:22"
+  },
+  {
     "company": "Braze, Inc.",
     "cik": "1676238",
     "form": "8-K",
@@ -2439,47 +2477,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1012019/000143774926033667/ex_1032727.htm",
     "date": "2026-10-27 17:28"
-  },
-  {
-    "company": "AEI INCOME &amp; GROWTH FUND 25 LLC",
-    "cik": "1185198",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Vente d'un bien immobilier générant un gain net de 1,126,000 $",
-    "activite": "Gestion d'investissements immobiliers",
-    "chiffres": {
-      "benefice": "$2,768,009",
-      "bpa": "$111.59"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1185198/000118519826000013/aei25-20261022.htm",
-    "date": "2026-10-27 17:26"
-  },
-  {
-    "company": "TRAVELZOO",
-    "cik": "1133311",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 45,
-    "resume": "Travelzoo affiche un revenu de 22,9 M$ en hausse de 3 % mais enregistre une perte nette de 2 M$.",
-    "activite": "Travelzoo est un club d'adhérents proposant des offres de voyage et des services liés aux voyages.",
-    "chiffres": {
-      "revenu": "$22.9 million (+3%)",
-      "bpa": "$(0.20)"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1133311/000113331126000019/ex-99109x30x20268xk.htm",
-    "date": "2026-10-27 14:43"
-  },
-  {
-    "company": "QNB CORP.",
-    "cik": "750558",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce des résultats financiers consolidés du troisième trimestre 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/750558/000119312526433741/qnbc-20261027.htm",
-    "date": "2026-10-27 14:22"
   }
 ]
