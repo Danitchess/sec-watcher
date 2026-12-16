@@ -1,5 +1,41 @@
 [
   {
+    "company": "AUTOZONE INC",
+    "cik": "866787",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Plan d'achat d'actions pour les employés d'AutoZone",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/exh_101.htm",
+    "date": "2026-12-16 17:30"
+  },
+  {
+    "company": "HPS Net Lease Income REIT",
+    "cik": "2107762",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Émission de 484 400 actions ordinaires pour 12,1 M$",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2107762/000119312526499604/ck0002107762-20261215.htm",
+    "date": "2026-12-16 17:28"
+  },
+  {
+    "company": "Cytosorbents Corp",
+    "cik": "1175151",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "La société a regagné la conformité aux exigences de capitalisation de Nasdaq après une offre d'actions.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926137941/tm2632126d1_8k.htm",
+    "date": "2026-12-16 17:26"
+  },
+  {
     "company": "Hancock Park Corporate Income, Inc.",
     "cik": "1661306",
     "form": "8-K",
@@ -2433,49 +2469,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526435451/mstr-20261028.htm",
     "date": "2026-10-28 10:28"
-  },
-  {
-    "company": "Fidelity Core Real Estate Fund",
-    "cik": "1953520",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le fonds annonce la modification de ses documents et la poursuite d’une offre privée d’actions.",
-    "activite": "Fidelity Core Real Estate Fund est un fonds de placement immobilier qui réalise une offre privée continue d’actions.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526435413/ck0001953520-20261028.htm",
-    "date": "2026-10-28 10:15"
-  },
-  {
-    "company": "Capitol Federal Financial, Inc.",
-    "cik": "1490906",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce des résultats du quatrième trimestre 2026 et d'un dividende de 0,085 $ par action.",
-    "activite": "",
-    "chiffres": {
-      "dividende": "$0.085 per share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1490906/000149090626000036/cffn-20261027.htm",
-    "date": "2026-10-28 09:45"
-  },
-  {
-    "company": "RUSH ENTERPRISES INC \\TX\\",
-    "cik": "1012019",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 90,
-    "resume": "Résultats du 3e trimestre 2026 en hausse avec revenus de $2.113 billion et dividende de $0.14 par action.",
-    "activite": "Opère le plus grand réseau de concessionnaires de véhicules commerciaux en Amérique du Nord.",
-    "chiffres": {
-      "revenu": "$2.113 billion",
-      "benefice": "$78.0 million",
-      "bpa": "$0.65",
-      "croissance": "5.8%",
-      "dividende": "$0.14"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1012019/000143774926033667/ex_1032727.htm",
-    "date": "2026-10-27 17:28"
   }
 ]
