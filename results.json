@@ -1,5 +1,29 @@
 [
   {
+    "company": "Federal Home Loan Bank of Topeka",
+    "cik": "1325878",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Topeka.",
+    "activite": "Elle obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1325878/000132587826000257/fhlbt-20261214.htm",
+    "date": "2026-12-17 10:49"
+  },
+  {
+    "company": "ExchangeRight Income Fund",
+    "cik": "1771514",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Nomination de nouveaux dirigeants et rappel des fonctions au sein du fonds.",
+    "activite": "Le fonds investit dans l'immobilier via des plateformes DST et REIT.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526500530/none-20261216.htm",
+    "date": "2026-12-17 10:30"
+  },
+  {
     "company": "AUTOZONE INC",
     "cik": "866787",
     "form": "8-K",
@@ -2442,32 +2466,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000203/a20263qex991dividend.htm",
     "date": "2026-10-28 15:04"
-  },
-  {
-    "company": "Curaleaf Holdings, Inc.",
-    "cik": "1756770",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 80,
-    "resume": "Curaleaf défend son offre d'achat d'Aurora en soulignant un premium de 86 % et des synergies potentielles.",
-    "activite": "Fournisseur international de produits de cannabis médicaux et de consommation",
-    "chiffres": {
-      "revenu": "US$1.5 billion",
-      "benefice": "US$350 million"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1756770/000162828026067856/a2026-10x27xcuraleafxres.htm",
-    "date": "2026-10-28 14:59"
-  },
-  {
-    "company": "Strategy Inc",
-    "cik": "1050446",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "La société a adopté des certificats modifiés permettant des dividendes quotidiens sur ses actions privilégiées.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526435451/mstr-20261028.htm",
-    "date": "2026-10-28 10:28"
   }
 ]
