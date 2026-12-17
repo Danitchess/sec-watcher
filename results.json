@@ -1,5 +1,29 @@
 [
   {
+    "company": "McEwen Inc.",
+    "cik": "314203",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "McEwen annonce l'avancement de la mine El Gallo et obtient un financement non dilutif de 35 M$",
+    "activite": "exploitation minière d'or",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926138569/tm2632253d1_8k.htm",
+    "date": "2026-12-17 17:27"
+  },
+  {
+    "company": "WILLIS LEASE FINANCE CORP",
+    "cik": "1018164",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Finalisation de la réincorporation de la société du Delaware vers le Nevada.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1018164/000119312526501561/d32594d8k.htm",
+    "date": "2026-12-17 17:26"
+  },
+  {
     "company": "PLUMAS BANCORP",
     "cik": "1168455",
     "form": "8-K",
@@ -2435,34 +2459,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1703056/000119312526437123/d572133d8k.htm",
     "date": "2026-10-29 09:23"
-  },
-  {
-    "company": "TECHPRECISION CORP",
-    "cik": "1328792",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "TechPrecision prolonge la date d’échéance de son crédit revolving de $4,500,000.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926119706/tm2628379d1_8k.htm",
-    "date": "2026-10-28 17:30"
-  },
-  {
-    "company": "Cactus, Inc.",
-    "cik": "1699136",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Cactus a affiché une forte performance au troisième trimestre 2026 avec une hausse du chiffre d'affaires et des marges",
-    "activite": "Cactus conçoit, fabrique, vend et loue des technologies de contrôle de pression et de tuyaux enroulables pour le secteur pétrolier et gazier",
-    "chiffres": {
-      "revenu": "$430.9 million",
-      "benefice": "$74.1 million",
-      "bpa": "$0.87",
-      "dividende": "$0.15 per share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026067952/whd-20260930xexhibit991.htm",
-    "date": "2026-10-28 17:30"
   }
 ]
