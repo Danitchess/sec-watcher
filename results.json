@@ -1,5 +1,43 @@
 [
   {
+    "company": "PLUMAS BANCORP",
+    "cik": "1168455",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 70,
+    "resume": "Plumas Bancorp prolonge son programme de rachat d'actions jusqu'en 2027.",
+    "activite": "Plumas Bancorp, via sa filiale Plumas Bank, offre des services bancaires et d'investissement aux particuliers et aux entreprises.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/ex_1059910.htm",
+    "date": "2026-12-17 15:00"
+  },
+  {
+    "company": "Federal Home Loan Bank of Atlanta",
+    "cik": "1331465",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Atlanta.",
+    "activite": "La banque obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1331465/000133146526000231/fhlba-20261215.htm",
+    "date": "2026-12-17 15:00"
+  },
+  {
+    "company": "DONEGAL GROUP INC",
+    "cik": "800457",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 90,
+    "resume": "Annonce d'un dividende trimestriel de 0,1925 $ par action",
+    "activite": "Holding d'assurance proposant des lignes de biens et de responsabilité dans 21 États",
+    "chiffres": {
+      "dividende": "$0.1925 per share (Class A), $0.175 per share (Class B)"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/800457/000117184326008132/exh_991.htm",
+    "date": "2026-12-17 15:00"
+  },
+  {
     "company": "Federal Home Loan Bank of Topeka",
     "cik": "1325878",
     "form": "8-K",
@@ -2426,45 +2464,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1699136/000162828026067952/whd-20260930xexhibit991.htm",
     "date": "2026-10-28 17:30"
-  },
-  {
-    "company": "S&amp;T BANCORP INC",
-    "cik": "719220",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "S&T Bancorp annonce une hausse de son dividende à 0,38 $ par action.",
-    "activite": "S&T Bancorp est la société holding de S&T Bank.",
-    "chiffres": {
-      "dividende": "$0.38"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/719220/000071922026000117/stba-20261028.htm",
-    "date": "2026-10-28 17:29"
-  },
-  {
-    "company": "FIRST FINANCIAL BANCORP /OH/",
-    "cik": "708955",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 90,
-    "resume": "Nomination de Timothy Massa au conseil d'administration de First Financial.",
-    "activite": "First Financial Bancorp est une société holding bancaire offrant des services bancaires et financiers à travers plusieurs divisions.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/708955/000070895526000198/ex991newdirector102726.htm",
-    "date": "2026-10-28 15:31"
-  },
-  {
-    "company": "Federal Home Loan Bank of Chicago",
-    "cik": "1331451",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 70,
-    "resume": "FHLBank Chicago annonce un dividende de 9,75% sur l'action B1 et 3,75% sur l'action B2 pour le T3 2026.",
-    "activite": "FHLBank Chicago fournit des avances, des lettres de crédit et finance des prêts hypothécaires via son programme Mortgage Partnership Finance.",
-    "chiffres": {
-      "dividende": "9.75% (B1), 3.75% (B2)"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000203/a20263qex991dividend.htm",
-    "date": "2026-10-28 15:04"
   }
 ]
