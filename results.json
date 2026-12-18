@@ -1,5 +1,45 @@
 [
   {
+    "company": "Capitol Federal Financial, Inc.",
+    "cik": "1490906",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "Annonce d'un dividende spécial de 0,04 $ par action.",
+    "activite": "",
+    "chiffres": {
+      "dividende": "$0.04 per share"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1490906/000149090626000051/cffn-20261218.htm",
+    "date": "2026-12-18 15:32"
+  },
+  {
+    "company": "ALPHA MODUS HOLDINGS, INC.",
+    "cik": "1862463",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 45,
+    "resume": "Accord de règlement de 500 000 $ et résiliation du co‑PDG",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226057383/ex10-1.htm",
+    "date": "2026-12-18 15:22"
+  },
+  {
+    "company": "Stepstone Private Credit Fund LLC",
+    "cik": "1950803",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "StepStone Private Credit Fund LLC a réalisé une offre privée de parts, avec un actif net de 3,300.1 M$ et une distribution de 0,60 $ par action.",
+    "activite": "",
+    "chiffres": {
+      "dividende": "$0.60 per Share"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1950803/000119312526503121/d184825d8k.htm",
+    "date": "2026-12-18 15:14"
+  },
+  {
     "company": "PermRock Royalty Trust",
     "cik": "1724009",
     "form": "8-K",
@@ -2423,43 +2463,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526005079/dfns8k102826.htm",
     "date": "2026-10-29 17:27"
-  },
-  {
-    "company": "Dermata Therapeutics, Inc.",
-    "cik": "1853816",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Première inscription à l’essai clinique d’un nouveau traitement anti‑acné.",
-    "activite": "Développe et commercialise un traitement hebdomadaire contre l’acné.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226049312/form8-k.htm",
-    "date": "2026-10-29 17:26"
-  },
-  {
-    "company": "IPC Alternative Real Estate Income Trust, Inc.",
-    "cik": "1959961",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Distribution de dividendes aux actionnaires",
-    "activite": "",
-    "chiffres": {
-      "dividende": "$0.0870"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1959961/000119312526437636/ck0001959961-20261029.htm",
-    "date": "2026-10-29 15:05"
-  },
-  {
-    "company": "Federal Home Loan Bank of Boston",
-    "cik": "1331463",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Boston.",
-    "activite": "La Federal Home Loan Bank of Boston obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000211/fhlbbost-20261026.htm",
-    "date": "2026-10-29 15:01"
   }
 ]
