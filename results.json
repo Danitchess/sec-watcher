@@ -1,5 +1,43 @@
 [
   {
+    "company": "PermRock Royalty Trust",
+    "cik": "1724009",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le Trust a annoncé une distribution en espèces de 96 007,03 $ aux détenteurs d'unités.",
+    "activite": "",
+    "chiffres": {
+      "dividende": "$96,007.03"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/2026-12_permrock_8-k.htm",
+    "date": "2026-12-18 11:12"
+  },
+  {
+    "company": "ENB Financial Corp",
+    "cik": "1437479",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Plan d'incitation annuel détaillant les conditions d'attribution des bonus",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/ex10-1.htm",
+    "date": "2026-12-18 11:11"
+  },
+  {
+    "company": "SAN JUAN BASIN ROYALTY TRUST",
+    "cik": "319655",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 10,
+    "resume": "Le Trust ne versera pas de distribution de trésorerie en décembre en raison de coûts de production élevés et de prix du gaz naturel bas.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/december_2026_8-k.htm",
+    "date": "2026-12-18 10:56"
+  },
+  {
     "company": "McEwen Inc.",
     "cik": "314203",
     "form": "8-K",
@@ -2423,41 +2461,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1331463/000133146326000211/fhlbbost-20261026.htm",
     "date": "2026-10-29 15:01"
-  },
-  {
-    "company": "VistaOne, L.P.",
-    "cik": "2044820",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "VistaOne a vendu des unités limitées pour environ 29,1 M$",
-    "activite": "Vente d'unités de partenariat limité dans le cadre d'une offre privée continue",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2044820/000119312526437602/ck0002044820-20261029.htm",
-    "date": "2026-10-29 14:49"
-  },
-  {
-    "company": "Celularity Inc",
-    "cik": "1752828",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 88,
-    "resume": "Celularity signe un accord exclusif avec Vesalius pour fabriquer des peptides API aux États‑Unis",
-    "activite": "Celularity développe et fabrique des thérapies cellulaires allogéniques et autologues ainsi que des biomatériaux axés sur la longévité",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226049203/ex99-1.htm",
-    "date": "2026-10-29 09:24"
-  },
-  {
-    "company": "ADT Inc.",
-    "cik": "1703056",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "ADT Inc. annonce la signature d'un accord définitif pour être acquis par Thrive Holdings.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1703056/000119312526437123/d572133d8k.htm",
-    "date": "2026-10-29 09:23"
   }
 ]
