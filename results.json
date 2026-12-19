@@ -1,5 +1,41 @@
 [
   {
+    "company": "COPART INC",
+    "cik": "900075",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 55,
+    "resume": "Copart a conclu un accord de prêt senior de 1,75 milliard $ et augmenté son crédit revolving à 1,75 milliard $.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/d198529d8k.htm",
+    "date": "2026-12-18 17:29"
+  },
+  {
+    "company": "SOAR AI, Inc.",
+    "cik": "1853070",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 25,
+    "resume": "Le dépôt signale des faiblesses matérielles et un changement d'auditeur.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/ex16-1.htm",
+    "date": "2026-12-18 17:28"
+  },
+  {
+    "company": "Hess Midstream LP",
+    "cik": "1789832",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Hess Midstream a conclu un accord de crédit de 1,5 milliard $ à cinq ans.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/d113415d8k.htm",
+    "date": "2026-12-18 17:27"
+  },
+  {
     "company": "Capitol Federal Financial, Inc.",
     "cik": "1490906",
     "form": "8-K",
@@ -2427,41 +2463,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/2074065/000110465926120529/tm2628601d1_8k.htm",
     "date": "2026-10-30 11:28"
-  },
-  {
-    "company": "United States Commodity Index Funds Trust",
-    "cik": "1479247",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le trust a publié les relevés mensuels de ses fonds USCI et CPER pour septembre 2026.",
-    "activite": "Émission et gestion de fonds indiciels de matières premières cotés sur le NYSE Arca",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1479247/000110465926120528/tm2627697d7_8k.htm",
-    "date": "2026-10-30 11:27"
-  },
-  {
-    "company": "Estrella Immunopharma, Inc.",
-    "cik": "1844417",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Nomination d'une nouvelle CEO et réorganisation du conseil.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1844417/000121390026113912/ea0310209-8k_estrella.htm",
-    "date": "2026-10-29 17:28"
-  },
-  {
-    "company": "T3 Defense Inc.",
-    "cik": "1787518",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "T3 Defense Inc. a réalisé une vente privée de 200 unités, levant 10 M$ et recevant 6,605 M$ de produits nets.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526005079/dfns8k102826.htm",
-    "date": "2026-10-29 17:27"
   }
 ]
