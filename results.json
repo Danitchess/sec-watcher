@@ -1,5 +1,29 @@
 [
   {
+    "company": "AUTOZONE INC",
+    "cik": "866787",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de crédit amendé et restitué entre AutoZone et ses prêteurs.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/exh_101.htm",
+    "date": "2026-12-21 17:30"
+  },
+  {
+    "company": "Boxlight Corp",
+    "cik": "1624512",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "Boxlight nomme Greg Wiggins président et directeur de la stratégie, avec un salaire de 280 000 $.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/boxl20261208_8k.htm",
+    "date": "2026-12-21 17:30"
+  },
+  {
     "company": "MERRILL LYNCH DEPOSITOR INC INDEXPLUS TRUST SERIES 2003-1",
     "cik": "1267332",
     "form": "8-K",
@@ -2437,29 +2461,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1494877/000119312526441892/d170330d8k.htm",
     "date": "2026-10-30 17:28"
-  },
-  {
-    "company": "Creatd, Inc.",
-    "cik": "1357671",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 72,
-    "resume": "Le communiqué annonce l'expiration d'une lettre d'intention tout en réaffirmant les priorités stratégiques de croissance et de renforcement du bilan.",
-    "activite": "Création et soutien d'entreprises technologiques, médias numériques et actifs de propriété intellectuelle.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026068611/creatdannouncesexpirationo.htm",
-    "date": "2026-10-30 16:55"
-  },
-  {
-    "company": "T1 Energy Inc.",
-    "cik": "1992243",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Déclaration de dépôt d'un prospectus de revente d'actions liées à des obligations convertibles",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026114466/ea0310173-8k_t1energy.htm",
-    "date": "2026-10-30 16:55"
   }
 ]
