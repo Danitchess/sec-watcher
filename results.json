@@ -1,5 +1,41 @@
 [
   {
+    "company": "Brookfield Renewable Partners Inc.",
+    "cik": "2154631",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Brookfield Renewable Partners annonce la réorganisation et le transfert d'actions suite à un plan d'arrangement",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2154631/000110465926139848/tm2632049d1_8k12b.htm",
+    "date": "2026-12-22 06:41"
+  },
+  {
+    "company": "Phunware, Inc.",
+    "cik": "1665300",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le procès‑verbal de l’assemblée annuelle 2026 a été présenté, incluant l’élection d’un administrateur et la ratification du cabinet comptable.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526506097/phun-20261217.htm",
+    "date": "2026-12-22 06:30"
+  },
+  {
+    "company": "INTERNATIONAL PAPER CO /NEW/",
+    "cik": "51434",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "International Paper annonce la radiation de sa cotation à la Bourse de Londres.",
+    "activite": "International Paper conçoit des solutions d'emballage durables, notamment des emballages en carton ondulé.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm",
+    "date": "2026-12-22 06:08"
+  },
+  {
     "company": "AUTOZONE INC",
     "cik": "866787",
     "form": "8-K",
@@ -2425,41 +2461,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1542447/000154244726000117/rpt-20261102.htm",
     "date": "2026-11-02 11:55"
-  },
-  {
-    "company": "Legacy Housing Corp",
-    "cik": "1436208",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Compte rendu de l'assemblée annuelle des actionnaires",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1436208/000110465926120752/legh-20261028x8k.htm",
-    "date": "2026-10-30 17:29"
-  },
-  {
-    "company": "QVC Group, Inc.",
-    "cik": "1254699",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 35,
-    "resume": "QVC Group a confirmé son plan de réorganisation et a émergé du Chapter 11.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000028/qvc-20261030.htm",
-    "date": "2026-10-30 17:29"
-  },
-  {
-    "company": "DIGITAL REALTY TRUST, L.P.",
-    "cik": "1494877",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Enregistrement de la revente d'actions liées à l'acquisition d'une participation de 16 % dans la joint‑venture Teraco.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1494877/000119312526441892/d170330d8k.htm",
-    "date": "2026-10-30 17:28"
   }
 ]
