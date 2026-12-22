@@ -1,5 +1,41 @@
 [
   {
+    "company": "Estrella Immunopharma, Inc.",
+    "cik": "1844417",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Estrella Immunopharma a conclu un prêt non garanti de 500 000 $ avec Eureka Therapeutics.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1844417/000121390026131998/ea0316261-8k_estrella.htm",
+    "date": "2026-12-22 17:29"
+  },
+  {
+    "company": "Arcutis Biotherapeutics, Inc.",
+    "cik": "1787306",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Arcutis poursuit Padagis pour contrefaçon de brevets sur sa crème ZORYVE.",
+    "activite": "développe et commercialise la crème ZORYVE pour le traitement du psoriasis",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/arqt-20261222.htm",
+    "date": "2026-12-22 17:25"
+  },
+  {
+    "company": "DYNAMIC AEROSPACE SYSTEMS Corp",
+    "cik": "1854526",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Dynamic Aerospace Systems a réalisé un fractionnement inverse de ses actions à un ratio de 1 pour 125.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/brql20261221_8k.htm",
+    "date": "2026-12-22 17:25"
+  },
+  {
     "company": "KBS Real Estate Investment Trust III, Inc.",
     "cik": "1482430",
     "form": "8-K",
@@ -2421,41 +2457,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/d159472d8k.htm",
     "date": "2026-11-02 20:43"
-  },
-  {
-    "company": "Mid-America Apartments, L.P.",
-    "cik": "1581776",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Mid-America Apartments, L.P. a conclu un accord de souscription pour émettre 350 M$ de billets senior.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1581776/000119312526443920/maa-20261102.htm",
-    "date": "2026-11-02 17:29"
-  },
-  {
-    "company": "MID AMERICA APARTMENT COMMUNITIES INC.",
-    "cik": "912595",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce d'une émission de notes senior de 350 M$",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/912595/000119312526443920/maa-20261102.htm",
-    "date": "2026-11-02 17:29"
-  },
-  {
-    "company": "GREYSTONE LOGISTICS, INC.",
-    "cik": "1088413",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le directeur Larry J. LeBarre prend sa retraite du conseil d'administration de Greystone Logistics, Inc.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926034323/glgi20261102_8k.htm",
-    "date": "2026-11-02 12:06"
   }
 ]
