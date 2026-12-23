@@ -1,5 +1,41 @@
 [
   {
+    "company": "IONIS PHARMACEUTICALS INC",
+    "cik": "874015",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 70,
+    "resume": "Ionis Pharmaceuticals a conclu un amendement avec AstraZeneca prévoyant un paiement de 374 M$ et des jalons de 50 M$ à 575 M$.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm",
+    "date": "2026-12-23 17:27"
+  },
+  {
+    "company": "Legacy Education Inc.",
+    "cik": "1836754",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Aucun élément significatif identifié",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/ex99-1.htm",
+    "date": "2026-12-23 17:25"
+  },
+  {
+    "company": "Kairos Pharma, LTD.",
+    "cik": "1962011",
+    "form": "8-K",
+    "sentiment": "negatif",
+    "score": 20,
+    "resume": "Kairos Pharma signale une non‑conformité aux exigences de capitaux propres et a levé 2,6 M$ d’équité.",
+    "activite": "Développement de thérapies oncologiques, notamment le candidat‑antibody ENV‑105 ciblant le CD105.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226058235/ex99-1.htm",
+    "date": "2026-12-23 17:25"
+  },
+  {
     "company": "nmr 2026-nv1 commercial mortgage trust",
     "cik": "2167696",
     "form": "8-K",
@@ -2419,43 +2455,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1674862/000119312526445650/ash-20261103.htm",
     "date": "2026-11-03 17:27"
-  },
-  {
-    "company": "Stewards, Inc.",
-    "cik": "1795851",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Accord de financement avec émission d'un billet convertible de 6,05 M$",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000333/ex10_1.htm",
-    "date": "2026-11-03 17:27"
-  },
-  {
-    "company": "Z Squared Inc.",
-    "cik": "1759186",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Nomination d'un nouveau directeur suite à une démission",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526005151/zsqr8k110326.htm",
-    "date": "2026-11-03 17:24"
-  },
-  {
-    "company": "Jaguar Health, Inc.",
-    "cik": "1585608",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Jaguar Health a versé un dividende spécial en actions préférentielles converties en actions ordinaires.",
-    "activite": "",
-    "chiffres": {
-      "dividende": "$0.0001 per share"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526445055/d152896d8k.htm",
-    "date": "2026-11-03 14:15"
   }
 ]
