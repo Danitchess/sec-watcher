@@ -1,5 +1,29 @@
 [
   {
+    "company": "AMASS BRANDS",
+    "cik": "1851491",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Les actionnaires ont approuvé l'amendement du plan d'incitation et le projet de regroupement d'actions.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000849/amass057_8k.htm",
+    "date": "2026-12-23 06:21"
+  },
+  {
+    "company": "Concord Acquisition Corp II",
+    "cik": "1851959",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 55,
+    "resume": "Concord Acquisition Corp II a prolongé la date limite de sa combinaison d'affaires au 31 décembre 2027 et a racheté des actions à 11,90 $ chacune.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1851959/000110465926140241/tm2632631d1_8k.htm",
+    "date": "2026-12-22 21:52"
+  },
+  {
     "company": "Estrella Immunopharma, Inc.",
     "cik": "1844417",
     "form": "8-K",
@@ -2433,29 +2457,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000177/fhlbcin-20261028.htm",
     "date": "2026-11-03 14:11"
-  },
-  {
-    "company": "Karyopharm Therapeutics Inc.",
-    "cik": "1503802",
-    "form": "8-K",
-    "sentiment": "negatif",
-    "score": 0,
-    "resume": "Karyopharm Therapeutics a déposé le 2 novembre 2026 une demande de mise en faillite Chapitre 11 et décrit son plan de restructuration.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1503802/000119312526444164/d141618d8k.htm",
-    "date": "2026-11-02 21:58"
-  },
-  {
-    "company": "MERCER INTERNATIONAL INC.",
-    "cik": "1333274",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Mercer International annonce un plan de restructuration de sa dette et de son capital via une procédure de Chapter 11.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1333274/000119312526444106/d159472d8k.htm",
-    "date": "2026-11-02 20:43"
   }
 ]
