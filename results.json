@@ -1,5 +1,29 @@
 [
   {
+    "company": "nmr 2026-nv1 commercial mortgage trust",
+    "cik": "2167696",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le trust a émis des certificats garantis par un portefeuille de prêts hypothécaires commerciaux.",
+    "activite": "Gestion d'un portefeuille de prêts hypothécaires commerciaux, multifamiliaux et de logements manufacturés.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003413/n6242_x18-8k.htm",
+    "date": "2026-12-23 13:22"
+  },
+  {
+    "company": "nmr 2026-nv1 commercial mortgage trust",
+    "cik": "2167696",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de poolage et de services détaillant la gestion des prêts hypothécaires commerciaux.",
+    "activite": "Gestion d'un portefeuille de prêts hypothécaires commerciaux et émission de certificats de titrisation.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003412/exh4_1-nmr2026nv1psa.htm",
+    "date": "2026-12-23 13:19"
+  },
+  {
     "company": "AMASS BRANDS",
     "cik": "1851491",
     "form": "8-K",
@@ -2433,29 +2457,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526445055/d152896d8k.htm",
     "date": "2026-11-03 14:15"
-  },
-  {
-    "company": "Federal Home Loan Bank of New York",
-    "cik": "1329842",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of New York.",
-    "activite": "La Federal Home Loan Bank of New York obtient la majorité de ses fonds par la vente d'obligations consolidées sur les marchés de capitaux.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426009475/fhlbny_8k.htm",
-    "date": "2026-11-03 14:13"
-  },
-  {
-    "company": "Federal Home Loan Bank of Cincinnati",
-    "cik": "1326771",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Cincinnati.",
-    "activite": "La Federal Home Loan Bank of Cincinnati émet des obligations consolidées pour financer ses activités.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000177/fhlbcin-20261028.htm",
-    "date": "2026-11-03 14:11"
   }
 ]
