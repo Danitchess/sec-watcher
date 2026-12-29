@@ -1,5 +1,31 @@
 [
   {
+    "company": "Quanome Technologies, Inc.",
+    "cik": "1996192",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Annonce de projets de centres de données pour soutenir plus de 300 M$ de demande IA.",
+    "activite": "Fournit des solutions d'accès à des centres de données multi-sites pour l'informatique IA.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/ea0316829-8k_quanome.htm",
+    "date": "2026-12-29 13:05"
+  },
+  {
+    "company": "Nuveen Churchill Private Capital Income Fund",
+    "cik": "1911066",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "Le fonds indique un NAV d'environ 1,5 milliard $ et des distributions régulières.",
+    "activite": "Fonds d'investissement privé spécialisé dans la dette et les actions de sociétés privées.",
+    "chiffres": {
+      "dividende": "$0.170"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1911066/000191106626000132/ncpif-20261229.htm",
+    "date": "2026-12-29 12:56"
+  },
+  {
     "company": "AI Financial Corp",
     "cik": "862861",
     "form": "8-K",
@@ -2421,33 +2447,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1644903/000143774926034991/ex_1036976.htm",
     "date": "2026-11-04 17:28"
-  },
-  {
-    "company": "Emergent BioSolutions Inc.",
-    "cik": "1367644",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Emergent BioSolutions a reçu une modification de contrat de 22,3 M$ pour fournir le vaccin BioThrax au Département de la Défense.",
-    "activite": "Emergent BioSolutions développe et fournit des vaccins et contre‑mesures contre les menaces biologiques, notamment le vaccin BioThrax.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1367644/000136764426000116/a1142026biothraxmodpr.htm",
-    "date": "2026-11-04 16:06"
-  },
-  {
-    "company": "CLOVER HEALTH INVESTMENTS, CORP. /DE",
-    "cik": "1801170",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Clover Health affiche une forte hausse du chiffre d'affaires et du bénéfice au troisième trimestre 2026.",
-    "activite": "Fournit des assurances Medicare Advantage et gère un réseau PPO.",
-    "chiffres": {
-      "revenu": "$759.3 million",
-      "benefice": "$6.4 million",
-      "croissance": "53%"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/1801170/000180117026000291/a3q26exx991xearningsrelease.htm",
-    "date": "2026-11-04 16:06"
   }
 ]
