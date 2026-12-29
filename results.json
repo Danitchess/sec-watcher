@@ -1,5 +1,41 @@
 [
   {
+    "company": "TruGolf Holdings, Inc.",
+    "cik": "1857086",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le 22 décembre 2026, TruGolf Holdings a tenu son assemblée annuelle avec approbation de plusieurs résolutions.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226058622/form8-k.htm",
+    "date": "2026-12-29 17:30"
+  },
+  {
+    "company": "Local Bounti Corporation/DE",
+    "cik": "1840780",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 65,
+    "resume": "Local Bounti répond à la mise en demeure de la NYSE, poursuit son activité et intègre l’acquisition Revol Greens.",
+    "activite": "Entreprise américaine d’agriculture intérieure (CEA) cultivant des légumes à feuilles avec sa technologie brevetée Stack & Flow.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1840780/000162828026081436/ex991delistingpr.htm",
+    "date": "2026-12-29 17:30"
+  },
+  {
+    "company": "MN8 Energy Holdings LLC",
+    "cik": "2136853",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Déclaration de résultats financiers du troisième trimestre 2026",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/mn8-20261229.htm",
+    "date": "2026-12-29 17:29"
+  },
+  {
     "company": "Quanome Technologies, Inc.",
     "cik": "1996192",
     "form": "8-K",
@@ -2411,41 +2447,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000212/fhlbc-20261102.htm",
     "date": "2026-11-05 11:35"
-  },
-  {
-    "company": "Kinetik Holdings Inc.",
-    "cik": "1692787",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Kinetik Holdings Inc. a publié ses résultats financiers du trimestre se terminant le 30 septembre 2026.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1692787/000169278726000142/apa-20261104.htm",
-    "date": "2026-11-04 17:30"
-  },
-  {
-    "company": "Medicus Pharma Ltd.",
-    "cik": "1997296",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 85,
-    "resume": "Medicus annonce une combinaison avec un SPAC valorisant SkinJect à 135 M$",
-    "activite": "Medicus Pharma est une biotech/life sciences spécialisée dans le développement d’actifs thérapeutiques innovants",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005748/exhibit99-1.htm",
-    "date": "2026-11-04 17:30"
-  },
-  {
-    "company": "cbdMD, Inc.",
-    "cik": "1644903",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le dépôt décrit un emprunt de 1,75 M$ à un taux de 9 % sur deux ans.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1644903/000143774926034991/ex_1036976.htm",
-    "date": "2026-11-04 17:28"
   }
 ]
