@@ -1,5 +1,29 @@
 [
   {
+    "company": "Adapti, Inc.",
+    "cik": "1420924",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de prêt de services exécutifs avec rémunération mensuelle définie",
+    "activite": "La société exploite une plateforme de représentation et de gestion d'athlètes, incluant le marketing NIL, les sponsors et les licences",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1420924/000149315226058815/ex10-1.htm",
+    "date": "2026-12-30 14:43"
+  },
+  {
+    "company": "Macquarie Energy Transition Infrastructure Fund, L.P.",
+    "cik": "2062936",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le fonds a réalisé une vente d'unités pour 2,285,000 $ et indique une valeur nette d'actif de 111,92 $ par unité.",
+    "activite": "Le fonds investit dans des infrastructures de transition énergétique au sein du programme METI.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2062936/000119312526515011/ck0002062936-20261230.htm",
+    "date": "2026-12-30 14:42"
+  },
+  {
     "company": "Brand Engagement Network Inc.",
     "cik": "1838163",
     "form": "8-K",
@@ -2423,29 +2447,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/2109823/000121390026116465/ea0311150-8k_leaders.htm",
     "date": "2026-11-05 17:30"
-  },
-  {
-    "company": "REVELATION BIOSCIENCES, INC.",
-    "cik": "1810560",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le dépôt informe de la publication des résultats financiers et de l'émission d'options sur actions.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1810560/000119312526450210/revb-20261105.htm",
-    "date": "2026-11-05 17:29"
-  },
-  {
-    "company": "Parabolic Technologies, Inc.",
-    "cik": "1826011",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Parabolic Technologies signe un accord d'émission d'unités avec Aegis Capital.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226050285/ex1-1.htm",
-    "date": "2026-11-05 17:28"
   }
 ]
