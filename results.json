@@ -1,5 +1,41 @@
 [
   {
+    "company": "Brand Engagement Network Inc.",
+    "cik": "1838163",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 75,
+    "resume": "La société a levé 528 000 $ via la vente de 55 000 actions ordinaires à 9,60 $ l’action.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058700/form8-k.htm",
+    "date": "2026-12-30 07:00"
+  },
+  {
+    "company": "Jasper Therapeutics, Inc.",
+    "cik": "1788028",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Jasper Therapeutics a tenu une assemblée spéciale où les actionnaires ont approuvé la conversion d'actions privilégiées et la nomination d'un administrateur.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026133826/ea0316909-8k_jasper.htm",
+    "date": "2026-12-30 07:00"
+  },
+  {
+    "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+    "cik": "1979414",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord de résiliation d'une attribution d'actions restreintes pour l'exercice 2026",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013928/neonctechnologies_10-1.htm",
+    "date": "2026-12-30 06:02"
+  },
+  {
     "company": "TruGolf Holdings, Inc.",
     "cik": "1857086",
     "form": "8-K",
@@ -2411,41 +2447,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226050285/ex1-1.htm",
     "date": "2026-11-05 17:28"
-  },
-  {
-    "company": "Federal Home Loan Bank of Atlanta",
-    "cik": "1331465",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Atlanta.",
-    "activite": "La banque obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1331465/000133146526000203/fhlba-20261102.htm",
-    "date": "2026-11-05 11:50"
-  },
-  {
-    "company": "Orange County Bancorp, Inc. /DE/",
-    "cik": "1754226",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce d'une présentation aux analystes sur la stratégie et la performance de la société.",
-    "activite": "Société mère d'Orange Bank & Trust Company et d'Orange Investment Advisors, offrant des services bancaires et de gestion d'investissements.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1754226/000110465926123183/tm2629127d1_8k.htm",
-    "date": "2026-11-05 11:37"
-  },
-  {
-    "company": "Federal Home Loan Bank of Chicago",
-    "cik": "1331451",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Chicago.",
-    "activite": "La banque obtient la plupart de ses fonds en vendant des obligations consolidées sur les marchés de capitaux.",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000212/fhlbc-20261102.htm",
-    "date": "2026-11-05 11:35"
   }
 ]
