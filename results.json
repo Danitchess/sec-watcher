@@ -1,5 +1,29 @@
 [
   {
+    "company": "Federal Home Loan Bank of Chicago",
+    "cik": "1331451",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit l'émission d'obligations consolidées par la Federal Home Loan Bank of Chicago.",
+    "activite": "La Federal Home Loan Bank of Chicago obtient ses fonds principalement par la vente d'obligations consolidées.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000249/fhlbc-20261228.htm",
+    "date": "2026-12-31 10:49"
+  },
+  {
+    "company": "Brookfield Private Equity Fund LP",
+    "cik": "2074065",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le fonds a réalisé une vente de parts d'une valeur de 1,468,500 $ et indique une valeur nette transactionnelle d'environ 28,75 à 29,80 $ par unité.",
+    "activite": "Le fonds investit aux côtés d'autres véhicules Brookfield dans le cadre du programme BPE.",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/2074065/000110465926141884/tm2632896d1_8k.htm",
+    "date": "2026-12-31 10:32"
+  },
+  {
     "company": "Brand Engagement Network Inc.",
     "cik": "1838163",
     "form": "8-K",
@@ -2421,31 +2445,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/875357/000087535726000061/a20260930bokfinvestordec.htm",
     "date": "2026-11-06 13:01"
-  },
-  {
-    "company": "DATA I/O CORP",
-    "cik": "351998",
-    "form": "8-K",
-    "sentiment": "positif",
-    "score": 80,
-    "resume": "Nomination d'un nouveau dirigeant pour renforcer les services globaux de l'entreprise",
-    "activite": "Fournit des services de programmation",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/351998/000165495426009591/daio_8k.htm",
-    "date": "2026-11-06 12:58"
-  },
-  {
-    "company": "Goldman Sachs Real Estate Finance Trust Inc",
-    "cik": "2027537",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le trust a vendu des actions non enregistrées, versé des distributions et accordé un prêt immobilier.",
-    "activite": "Financement d'actifs immobiliers par des prêts hypothécaires.",
-    "chiffres": {
-      "dividende": "$0.1480"
-    },
-    "url": "https://www.sec.gov/Archives/edgar/data/2027537/000119312526451357/d180500d8k.htm",
-    "date": "2026-11-06 12:57"
   }
 ]
