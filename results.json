@@ -1,5 +1,41 @@
 [
   {
+    "company": "Brand Engagement Network Inc.",
+    "cik": "1838163",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Le rapport décrit la tenue de l'assemblée annuelle des actionnaires et le vote sur la nomination de dirigeants et d'un cabinet d'audit.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058915/form8-k.htm",
+    "date": "2026-12-30 17:29"
+  },
+  {
+    "company": "Liminatus Pharma, Inc.",
+    "cik": "1971387",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Liminatus Pharma a conclu des accords de bons de souscription prévoyant jusqu'à 66 M$ de produits potentiels.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926141741/tm2632984d1_8k.htm",
+    "date": "2026-12-30 17:26"
+  },
+  {
+    "company": "Monroe Capital Income Plus Corp",
+    "cik": "1742313",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 80,
+    "resume": "Le conseiller a prolongé la remise partielle des frais de gestion jusqu'au 31 décembre 2027.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1742313/000110465926141739/tm2632974d1_8k.htm",
+    "date": "2026-12-30 17:25"
+  },
+  {
     "company": "Adapti, Inc.",
     "cik": "1420924",
     "form": "8-K",
@@ -2411,41 +2447,5 @@
     },
     "url": "https://www.sec.gov/Archives/edgar/data/2027537/000119312526451357/d180500d8k.htm",
     "date": "2026-11-06 12:57"
-  },
-  {
-    "company": "HUMANA INC",
-    "cik": "49071",
-    "form": "8-K",
-    "sentiment": "inconnu",
-    "score": 50,
-    "resume": "{\"sentiment\":\"positif\",\"score\":85,\"resume\":\"Humana présente des résultats solides au troisième trimestre 2026 avec une perte ajustée par action de 0,70 $ et une forte croissance de son",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000064/a3q2026humanaincpostedrema.htm",
-    "date": "2026-11-06 06:09"
-  },
-  {
-    "company": "K&amp;F GROWTH ACQUISITION CORP. II",
-    "cik": "2029976",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le SPAC a prolongé la date limite de sa combinaison d'affaires et a procédé à des rachats d'actions.",
-    "activite": "une société d'acquisition visant à réaliser une combinaison d'affaires",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2029976/000121390026116547/ea0311137-8k_kfgrow2.htm",
-    "date": "2026-11-06 06:06"
-  },
-  {
-    "company": "Leader&#39;s Advantage Acquisition Corp.",
-    "cik": "2109823",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce de la séparation des actions et des bons de souscription des unités émises lors de l'IPO.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/2109823/000121390026116465/ea0311150-8k_leaders.htm",
-    "date": "2026-11-05 17:30"
   }
 ]
