@@ -1,5 +1,31 @@
 [
   {
+    "company": "Eos SENOLYTIX, Inc.",
+    "cik": "1574235",
+    "form": "8-K",
+    "sentiment": "neutre",
+    "score": 50,
+    "resume": "Accord d'indemnisation pour les dirigeants de la société.",
+    "activite": "",
+    "chiffres": {},
+    "url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/ex10-1.htm",
+    "date": "2026-12-31 17:28"
+  },
+  {
+    "company": "PATRIOT NATIONAL BANCORP INC",
+    "cik": "1098146",
+    "form": "8-K",
+    "sentiment": "positif",
+    "score": 85,
+    "resume": "Patriot National Bancorp annonce une restructuration réussie et une hausse de sa valeur comptable.",
+    "activite": "Banque américaine offrant des services financiers aux clients fortunés.",
+    "chiffres": {
+      "croissance": "+57%"
+    },
+    "url": "https://www.sec.gov/Archives/edgar/data/1098146/000143774926040994/ex_1063711.htm",
+    "date": "2026-12-31 17:25"
+  },
+  {
     "company": "RCM TECHNOLOGIES, INC.",
     "cik": "700841",
     "form": "8-K",
@@ -2421,29 +2447,5 @@
     "chiffres": {},
     "url": "https://www.sec.gov/Archives/edgar/data/1987221/000119312526452987/d178442d8k.htm",
     "date": "2026-11-09 11:40"
-  },
-  {
-    "company": "SYPRIS SOLUTIONS INC",
-    "cik": "864240",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Le rapport indique qu'un vice‑président a pris un congé médical.",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/864240/000143774926035762/sypr20261108_8k.htm",
-    "date": "2026-11-09 11:30"
-  },
-  {
-    "company": "RPM INTERNATIONAL INC/DE/",
-    "cik": "110621",
-    "form": "8-K",
-    "sentiment": "neutre",
-    "score": 50,
-    "resume": "Annonce du programme d'amélioration opérationnelle MAP 2030 lors d'une Investor Day",
-    "activite": "",
-    "chiffres": {},
-    "url": "https://www.sec.gov/Archives/edgar/data/110621/000119312526452970/d152872d8k.htm",
-    "date": "2026-11-09 11:28"
   }
 ]
